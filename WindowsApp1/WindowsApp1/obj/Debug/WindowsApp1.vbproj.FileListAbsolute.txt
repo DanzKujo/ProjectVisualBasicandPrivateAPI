@@ -1,0 +1,15 @@
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.exe.config
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.exe
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.pdb
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.xml
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\bin\Debug\Newtonsoft.Json.xml
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbprojAssemblyReference.cache
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.Form1.resources
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.Resources.resources
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbproj.GenerateResource.cache
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbproj.CoreCompileInputs.cache
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbproj.CopyComplete
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.exe
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.xml
+C:\Users\dcro\Desktop\Teste Subscricao\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.pdb
